@@ -165,7 +165,6 @@ def evaluate_model(model_path, data_csv, base_dir=None, device='cuda:0', margin=
     axes[0].set_xticklabels(classes, rotation=45)
     axes[0].set_yticks(tick_marks)
     axes[0].set_yticklabels(classes)
-    s
     thresh = cm.max() / 2.
     for i in range(cm.shape[0]):
         for j in range(cm.shape[1]):
