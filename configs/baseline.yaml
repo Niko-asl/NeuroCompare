@@ -9,8 +9,8 @@ experiment:
 
 # Data configuration
 data:
-  data: "/home/niko/Desktop/Final/dataset_splits.csv"
-  base_dir: "/home/niko"
+  data: "path/to/dataset_splits.csv"
+  base_dir: null  # set if final_file paths in the CSV are relative
   batch_size: 8
   balanced_sampling: true
   num_workers: 4

@@ -1,2 +1,37 @@
+# Python
 __pycache__/
 *.pyc
+*.egg-info/
+.ipynb_checkpoints/
+
+# Run outputs and checkpoints
+output/
+scripts/output/
+*.pt
+*.pth
+*.ckpt
+runs/
+wandb/
+
+# Imaging data: never commit scans (cohort data-use agreements)
+*.nii
+*.nii.gz
+*.dcm
+*.h5
+*.hdf5
+*.mgz
+
+# Local manifests, splits and results (may contain subject IDs)
+manifests/
+prep/
+*_preprocessed_data/
+external_evaluation_results/
+dataset_splits*.csv
+splits*.csv
+
+# Logs and editors
+*.log
+slurm-*.out
+.vscode/
+.idea/
+.DS_Store
