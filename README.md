@@ -103,9 +103,3 @@ scripts/         command-line entry points
 utils/           CLI/config parsing, losses, model utilities
 docs/            option reference
 ```
-
-## Citation
-
-If you use NeuroCompare, please cite the archived release:
-
-> Aslanichvili, N. *NeuroCompare*. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
